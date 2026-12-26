@@ -16,8 +16,7 @@
       "version": "2.0.20",
       "filename": "dfu_clip.zip",
       "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/clip-v2.0.20/dfu_clip.zip",
-      "releaseNotes": "**Important:** on some Clips, an unplugged bite piece or a damaged bite cable could be read as a full bite and call for full output. The Clip now sends zero whenever it can't get a good reading from the bite.
-",
+      "releaseNotes": "The Clip is easier for the Hub to find after losing signal",
       "minAppVersion": "2.0.0"
     }
   },
