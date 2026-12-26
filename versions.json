@@ -13,10 +13,11 @@
       "minAppVersion": "1.1.0"
     },
     "2x": {
-      "version": "2.0.18",
+      "version": "2.0.20",
       "filename": "dfu_clip.zip",
-      "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/clip-v2.0.18/dfu_clip.zip",
-      "releaseNotes": "Fix Bluetooth",
+      "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/clip-v2.0.20/dfu_clip.zip",
+      "releaseNotes": "**Important:** on some Clips, an unplugged bite piece or a damaged bite cable could be read as a full bite and call for full output. The Clip now sends zero whenever it can't get a good reading from the bite.
+",
       "minAppVersion": "2.0.0"
     }
   },
@@ -34,24 +35,24 @@
       "minAppVersion": "1.1.0"
     },
     "2x": {
-      "version": "2.1.8",
+      "version": "2.1.15",
       "filename": "dfu_hub.zip",
-      "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/hub-v2.1.8/dfu_hub.zip",
-      "releaseNotes": "Fix Bluetooth",
+      "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/hub-v2.1.15/dfu_hub.zip",
+      "releaseNotes": "General Bluetooth reliability fixes",
       "minAppVersion": "2.0.0"
     }
   },
   "pedal": {
-    "version": "1.0.16",
+    "version": "1.0.17",
     "filename": "dfu_pedal.zip",
-    "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/pedal-v1.0.16/dfu_pedal.zip",
-    "releaseNotes": "First pedal release",
+    "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/pedal-v1.0.17/dfu_pedal.zip",
+    "releaseNotes": "Final transmit power and Bluetooth fix",
     "minAppVersion": "2.1.0",
     "1x": {
-      "version": "1.0.15",
+      "version": "1.0.17",
       "filename": "dfu_pedal.zip",
-      "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/pedal-v1.0.15/dfu_pedal.zip",
-      "releaseNotes": "First pedal release",
+      "url": "https://github.com/mvstimpson/shARC-firmware-releases/releases/download/pedal-v1.0.17/dfu_pedal.zip",
+      "releaseNotes": "Final transmit power and Bluetooth fix",
       "minAppVersion": "2.1.0"
     },
     "2x": {
